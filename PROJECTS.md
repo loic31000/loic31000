@@ -18,7 +18,7 @@ Les dépôts privés ne sont **jamais** lus ni publiés dans cet index.
 ## Sécurité, réseau & investigations (3)
 
 - **[CyberHub](https://github.com/loic31000/CyberHub)** - Hub de cybersécurité local : veille CVE, IOC, MITRE ATT&amp;CK, OSINT, BGP et playbooks de réponse à incident. Go, React et SQLite.  
-  <sub>TypeScript · dernier push 2026-11-05</sub>
+  <sub>TypeScript · dernier push 2026-12-07</sub>
 - **[bgp-monitor-orange-hijack](https://github.com/loic31000/bgp-monitor-orange-hijack)** - Moniteur BGP passif en Python (API RIPEstat), développé pendant l'enquête sur le hijack visant Orange France (AS3215).  
   <sub>Python · dernier push 2026-10-21</sub>
 - **[bgp-hijack-orange-2026](https://github.com/loic31000/bgp-hijack-orange-2026)** - Investigation technique indépendante BGP Hijack visant Orange France (AS3215). Rapport final corrigé après revue avec Doug Madory (Kentik).  
@@ -96,7 +96,7 @@ Les dépôts privés ne sont **jamais** lus ni publiés dans cet index.
 ## Autres dépôts publics (3)
 
 - **[journal-migraines](https://github.com/loic31000/journal-migraines)** - Journal des maux de tête pour Android, 100 % local  
-  <sub>JavaScript · dernier push 2026-11-17</sub>
+  <sub>JavaScript · dernier push 2026-12-06</sub>
 - **[KERYNQ](https://github.com/loic31000/KERYNQ)** - Atelier de recherche Web et IA : 39 univers, 28 moteurs, prompts personnalisés. HTML, CSS, JS et PWA, sans serveur ni compte.  
   <sub>Python · dernier push 2026-11-02</sub>
 - **[GhostNet](https://github.com/loic31000/GhostNet)** - Code et documentation à découvrir sur le dépôt.  
